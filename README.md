@@ -10,4 +10,4 @@ A fun command-line program that translates normal messages into a secret code—
   - **Short words (< 3 letters):** Reverses the word.
   - **Longer words (3+ letters):** Moves the first letter to the end and adds 3 random letters to both the start and the end of the word.
 - **Concepts practiced:** Strings, lists, slicing, loops, conditionals, and Python's `random` module.
--
+
